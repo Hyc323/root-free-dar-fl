@@ -1,0 +1,13 @@
+{
+  "num_clients": 10,
+  "num_rounds": 30,
+  "client_fraction": 1.0,
+  "local_epochs": 1,
+  "batch_size": 128,
+  "learning_rate": 0.01,
+  "momentum": 0.9,
+  "weight_decay": 0.0005,
+  "seed": 2026,
+  "partition_folder": "cifar10_n10_alpha0p3_seed2026",
+  "model_name": "SmallCNN"
+}

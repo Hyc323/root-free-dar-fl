@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data and generated partitions (use docs/data.md to regenerate)
+data/raw/
+data/downloads/
+data/partitions/
+
+# Experiment outputs, logs, checkpoints (large / regenerable)
+results/
+*_logs/
+*.pt
+*.pth
+*.ckpt
+*.log
+
+# Local secrets and temporary files
+.env
+*.tmp

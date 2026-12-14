@@ -1,0 +1,6 @@
+{
+  "num_clients": 10,
+  "dirichlet_alpha": 0.3,
+  "seed": 2026,
+  "minimum_client_samples": 50
+}

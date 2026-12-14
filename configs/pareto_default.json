@@ -1,0 +1,31 @@
+{
+  "dataset": "CIFAR-10",
+  "partition": "noniid",
+  "rounds": 5,
+  "seed": 2026,
+  "num_clients": 10,
+  "selection": {
+    "method": "random",
+    "k": 6,
+    "local_epochs": 1,
+    "learning_rate": 0.01
+  },
+  "attack": {
+    "type": "none",
+    "malicious_clients": [],
+    "start_round": 1,
+    "end_round": 0
+  },
+  "aggregation": {
+    "method": "reputation",
+    "clip_factor": 2.0,
+    "trust_floor": 0.1,
+    "trust_gamma": 1.0
+  },
+  "reputation": {
+    "alpha": 0.3,
+    "decay": 0.9,
+    "floor": 0.1,
+    "direction_weight": 0.0
+  }
+}

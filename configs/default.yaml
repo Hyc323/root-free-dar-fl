@@ -1,0 +1,32 @@
+# 基础信息
+dataset: "MNIST"
+num_clients: 10
+seed: 42
+device: "cuda"
+
+# 模型
+model: "CNN"
+in_channels: 1
+num_classes: 10
+
+# 联邦训练通用
+local_epochs: 5
+batch_size: 64
+lr_local: 0.01
+optimizer: "SGD"
+momentum: 0.9
+global_rounds: 50
+
+# 数据划分
+non_iid_alpha: 0.5
+
+# 投毒设置
+poison_client_ratio: 0.2
+attack_type_list: ["sign_flipping", "scaling"]
+sign_flip_scale: -1.0
+scaling_factor: 10.0
+
+# 梯度输出配置
+save_gradient: True
+gradient_save_path: "./results/gradients/"
+feature_list: ["grad_norm", "cosine_similarity", "layerwise_grad"]
